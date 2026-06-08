@@ -18,12 +18,7 @@ This project investigates how TrkA signaling influences Influenza A virus replic
 - clusterProfiler
 - ggplot2
 
-## Key Findings
-
-(Your results here)
-
 ## Files
-
-- analysis.Rmd
-- figures/
-- results/
+- DESeq2_GSE203539.Rmd
+- DESeq2_GSE203539.pdf
+- BMB 502_Final Term Project Paper
